@@ -1,0 +1,5 @@
+replicaCount: 2
+image:
+  tag: v2
+config:
+  APP_ENV: "k8s-kind"

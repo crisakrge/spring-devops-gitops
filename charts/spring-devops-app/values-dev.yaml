@@ -1,0 +1,5 @@
+replicaCount: 1
+image:
+  tag: v2
+config:
+  APP_ENV: "dev"

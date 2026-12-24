@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://github.com/crisakrge/spring-devops-gitops.git
     targetRevision: main
-    path: spring-devops-app
+    path: charts/spring-devops-app
     helm:
       valueFiles:
         - values.yaml
