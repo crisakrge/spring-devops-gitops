@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: spring-devops-config
+data:
+  APP_ENV: {{ .Values.config.APP_ENV | quote }}
+  SPRING_PROFILES_ACTIVE: {{ .Values.config.SPRING_PROFILES_ACTIVE | quote }}
+  APP_VERSION: {{ .Values.config.APP_VERSION | quote }}

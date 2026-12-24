@@ -1,0 +1,32 @@
+replicaCount: 2
+
+image:
+  repository: spring-devops-app
+  tag: v2
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 8080
+
+config:
+  APP_ENV: "k8s-kind"
+  SPRING_PROFILES_ACTIVE: "prod"
+  APP_VERSION: "v2"
+
+secret:
+  API_KEY: "demo-secret-key-local"
+
+resources:
+  requests:
+    cpu: "100m"
+    memory: "256Mi"
+  limits:
+    cpu: "500m"
+    memory: "512Mi"
+
+autoscaling:
+  enabled: true
+  minReplicas: 2
+  maxReplicas: 5
+  targetCPUUtilizationPercentage: 50
